@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Code, Mail, Github, Linkedin, Server, Database, Globe, ChevronDown, ExternalLink } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Code, Mail, Github, Linkedin, Server, Database, Globe, ExternalLink } from 'lucide-react';
 import './App.css';
 
 function App() {
